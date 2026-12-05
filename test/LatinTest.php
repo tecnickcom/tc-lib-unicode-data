@@ -3,7 +3,6 @@
 /**
  * LatinTest.php
  *
- * @since       2011-05-23
  * @category    Library
  * @package     UnicodeData
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * Latin Test
  *
- * @since       2011-05-23
  * @category    Library
  * @package     UnicodeData
  * @author      Nicola Asuni <info@tecnick.com>

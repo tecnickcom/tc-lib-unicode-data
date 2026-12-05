@@ -3,7 +3,6 @@
 /**
  * LineBreakTest.php
  *
- * @since       2026-10-09
  * @category    Library
  * @package     UnicodeData
  * @author      Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * LineBreak Test
  *
- * @since       2026-10-09
  * @category    Library
  * @package     UnicodeData
  * @author      Nicola Asuni <info@tecnick.com>

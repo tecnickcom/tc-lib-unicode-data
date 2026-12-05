@@ -3,7 +3,6 @@
 /**
  * BidiClassTest.php
  *
- * @since       2026-07-17
  * @category    Library
  * @package     UnicodeData
  * @author      Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * BidiClass Test
  *
- * @since       2026-07-17
  * @category    Library
  * @package     UnicodeData
  * @author      Nicola Asuni <info@tecnick.com>
